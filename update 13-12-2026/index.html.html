@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="ml" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME CAR LEASE | വിശ്വസ്തമായ യൂസ്ഡ് കാറുകൾ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Malayalam & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Social Brand Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Malayalam"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', sans-serif;
+            background-color: #f8fafc;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        .tab-active {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        /* iOS / Safari solid button & icon containment fixes */
+        .ios-social-btn {
+            -webkit-appearance: none;
+            appearance: none;
+            -webkit-tap-highlight-color: transparent;
+            box-sizing: border-box;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            white-space: nowrap;
+            max-width: 100%;
+            overflow: hidden;
+            line-height: 1;
+            text-decoration: none;
+        }
+        .ios-insta-fill {
+            background-color: #db2777;
+            background-image: linear-gradient(45deg, #f59e0b 0%, #ec4899 50%, #9333ea 100%);
+            color: #ffffff;
+        }
+        .ios-fb-fill {
+            background-color: #1877f2;
+            color: #ffffff;
+        }
+        .ios-wa-fill {
+            background-color: #16a34a;
+            color: #ffffff;
+        }
+        .ios-brand-svg {
+            display: block;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased pb-24 md:pb-0">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed top-20 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+    <!-- Top Navigation Bar (100% Clean Public View - NO Admin Button) -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20 gap-2">
+                <!-- Logo / Brand -->
+                <div class="flex items-center gap-3 cursor-pointer shrink-0" onclick="switchTab('available')">
+                    <!-- Circular Brand Logo Container -->
+                    <div id="header-logo-container" class="w-11 h-11 md:w-13 md:h-13 rounded-full bg-black border-2 border-sky-500 flex items-center justify-center overflow-hidden shadow-md shrink-0">
+                        <!-- Custom SVG matching PRIME CAR LEASE circular logo -->
+                        <svg viewBox="0 0 200 200" class="w-full h-full">
+                            <circle cx="100" cy="100" r="98" fill="#05070a"/>
+                            <circle cx="100" cy="100" r="93" fill="none" stroke="#0ea5e9" stroke-width="4.5"/>
+                            <!-- Sleek Car Roof & Body Silhouette -->
+                            <path d="M36 86 Q95 52 158 84 Q126 73 94 78 Q66 82 36 86 Z" fill="#ffffff"/>
+                            <path d="M55 86 Q102 68 152 87 Q122 80 94 84 Z" fill="#0ea5e9"/>
+                            <polygon points="145,87 166,89 156,95" fill="#0ea5e9"/>
+                            <!-- Bold 'P' in Blue -->
+                            <path d="M35 88 L68 88 Q82 88 79 102 Q76 115 60 115 L46 115 L42 132 L29 132 L36 101 L24 101 L26 94 L38 94 Z" fill="#0ea5e9"/>
+                            <path d="M49 96 L62 96 Q68 96 67 102 Q66 107 59 107 L47 107 Z" fill="#05070a"/>
+                            <!-- 'RIME' in White -->
+                            <text x="78" y="121" fill="#ffffff" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-style="italic" font-size="31" letter-spacing="1">RIME</text>
+                            <!-- Blue Lines & CAR LEASE Subtitle -->
+                            <line x1="26" y1="138" x2="48" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                            <text x="100" y="142" text-anchor="middle" fill="#0ea5e9" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" letter-spacing="2.5">CAR LEASE</text>
+                            <line x1="152" y1="138" x2="174" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 id="nav-dealer-name" class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-slate-900 leading-none">
+                            PRIME CAR LEASE
+                        </h1>
+                        <p id="nav-dealer-tagline" class="text-[11px] md:text-xs text-slate-500 font-medium mt-1">
+                            വിശ്വസ്തമായ പ്രീ-ഓൺഡ് കാറുകൾ
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation Tabs (3 Pages) -->
+                <nav class="hidden lg:flex items-center bg-slate-100 p-1.5 rounded-2xl border border-slate-200/60">
+                    <button onclick="switchTab('available')" id="desk-tab-available" class="nav-btn tab-active px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2">
+                        <i data-lucide="car" class="w-4 h-4"></i>
+                        <span>Available Cars <span class="text-xs opacity-80 font-normal">(വണ്ടികൾ)</span></span>
+                    </button>
+                    <button onclick="switchTab('customers')" id="desk-tab-customers" class="nav-btn text-slate-600 hover:text-slate-900 px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2">
+                        <i data-lucide="smile" class="w-4 h-4"></i>
+                        <span>Happy Customers <span class="text-xs opacity-80 font-normal">(കസ്റ്റമേഴ്സ്)</span></span>
+                    </button>
+                    <button onclick="switchTab('about')" id="desk-tab-about" class="nav-btn text-slate-600 hover:text-slate-900 px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2">
+                        <i data-lucide="info" class="w-4 h-4"></i>
+                        <span>About Us <span class="text-xs opacity-80 font-normal">(വിവരങ്ങൾ)</span></span>
+                    </button>
+                </nav>
+
+                <!-- Quick Social & WhatsApp Group Access in Header -->
+                <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                    <a id="header-insta-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram Page" title="Instagram Page" class="ios-social-btn ios-insta-fill w-9 h-9 md:w-10 md:h-10 rounded-xl shadow-sm hover:opacity-95 transition">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-4 h-4 md:w-[18px] md:h-[18px]" aria-hidden="true">
+                            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                        </svg>
+                    </a>
+                    <a id="header-fb-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook Page" title="Facebook Page" class="ios-social-btn ios-fb-fill w-9 h-9 md:w-10 md:h-10 rounded-xl shadow-sm hover:opacity-95 transition">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-4 h-4 md:w-[18px] md:h-[18px]" aria-hidden="true">
+                            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/>
+                        </svg>
+                    </a>
+                    <!-- <a id="header-wagroup-btn" href="https://chat.whatsapp.com" target="_blank" rel="noopener" class="ios-social-btn ios-wa-fill px-3 py-2 md:px-3.5 md:py-2.5 rounded-xl text-xs font-bold shadow-sm hover:opacity-95 transition">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-4 h-4 md:w-[18px] md:h-[18px]" aria-hidden="true">
+                            <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.28-.92-2.44.04-1.16.62-1.72.86-1.96.24-.24.51-.29.68-.29.17 0 .34 0 .49.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.28.02.44-.09.17-.14.27-.27.42-.14.15-.29.33-.41.44-.14.13-.28.27-.12.53.16.26.72 1.19 1.55 1.93 1.06.95 1.96 1.25 2.24 1.39.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.62-.14.25.09 1.58.75 1.85.88.27.13.45.2.52.31Z"/>
+                            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.03-1.32A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.99.78.8-2.91-.2-.31A8.2 8.2 0 1 1 12 20.2Z"/>
+                        </svg>
+                        <span class="hidden sm:inline">Join Group</span>
+                        <span class="sm:hidden">Group</span>
+                    </a> -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Control Toolbar (Hidden until PIN Login is unlocked) -->
+    <div id="admin-banner" class="hidden bg-amber-50 border-b border-amber-200 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+                <span class="flex h-3 w-3 relative shrink-0">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-500 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-amber-600"></span>
+                </span>
+                <p class="text-xs sm:text-sm font-semibold text-amber-900">
+                    Admin Mode Active — വണ്ടികൾ, കസ്റ്റമേഴ്സ്, ലോഗോ, സോഷ്യൽ മീഡിയ ലിങ്കുകൾ എന്നിവ എഡിറ്റ് ചെയ്യാം.
+                </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 w-full lg:w-auto">
+                <button onclick="openCarModal()" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-3.5 py-2 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+                    <i data-lucide="plus-circle" class="w-4 h-4 text-amber-400"></i>
+                    <span>+ Add New Car</span>
+                </button>
+                <button onclick="openCustomerModal()" class="bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+                    <i data-lucide="user-plus" class="w-4 h-4"></i>
+                    <span>+ Add Happy Customer</span>
+                </button>
+                <button onclick="openAboutEditModal()" class="bg-amber-200 hover:bg-amber-300 text-amber-950 text-xs font-bold px-3 py-2 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+                    <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
+                    <span>Edit Details & Links</span>
+                </button>
+                <button onclick="openPinSettingsModal()" class="bg-white hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-bold px-3 py-2 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+                    <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+                    <span>Change PIN</span>
+                </button>
+                <button onclick="logoutAdmin()" class="bg-red-600 hover:bg-red-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl flex items-center justify-center gap-1.5 shadow-sm">
+                    <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10">
+
+        <!-- ========================================================= -->
+        <!-- PAGE 1: AVAILABLE CARS (ഇപ്പോൾ അവൈലബിൾ ആയ വണ്ടികൾ)         -->
+        <!-- ========================================================= -->
+        <section id="section-available" class="page-section space-y-6">
+            <!-- Hero / Header Banner -->
+            <div class="bg-gradient-to-r from-slate-950 via-slate-900 to-sky-950 rounded-3xl p-6 md:p-10 text-white shadow-xl relative overflow-hidden border border-sky-900/40">
+                <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div class="max-w-2xl space-y-3">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/20 text-sky-200 border border-sky-400/30">
+                            <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
+                            PRIME CAR LEASE • Quality Checked 
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight">
+                            ഇപ്പോൾ ലീസിനായി തയ്യാറായ മികച്ച കാറുകൾ
+                        </h2>
+                        <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                            പുതിയ സ്റ്റോക്ക് അപ്ഡേറ്റുകൾ ഉടൻ അറിയാൻ ഞങ്ങളുടെ WhatsApp ഗ്രൂപ്പിലും സോഷ്യൽ മീഡിയ പേജുകളിലും ജോയിൻ ചെയ്യൂ.
+                        </p>
+                        <div class="pt-2 flex flex-wrap gap-2.5">
+                            <a id="hero-wagroup-btn" href="https://chat.whatsapp.com" target="_blank" rel="noopener" class="ios-social-btn ios-wa-fill font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm shadow-lg hover:opacity-95 transition">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-4 h-4 sm:w-[18px] sm:h-[18px]" aria-hidden="true">
+                                    <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.28-.92-2.44.04-1.16.62-1.72.86-1.96.24-.24.51-.29.68-.29.17 0 .34 0 .49.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.28.02.44-.09.17-.14.27-.27.42-.14.15-.29.33-.41.44-.14.13-.28.27-.12.53.16.26.72 1.19 1.55 1.93 1.06.95 1.96 1.25 2.24 1.39.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.62-.14.25.09 1.58.75 1.85.88.27.13.45.2.52.31Z"/>
+                                    <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.03-1.32A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.99.78.8-2.91-.2-.31A8.2 8.2 0 1 1 12 20.2Z"/>
+                                </svg>
+                                <span>WhatsApp ഗ്രൂപ്പിൽ ജോയിൻ ചെയ്യാം</span>
+                            </a>
+                            <a id="hero-insta-btn" href="https://instagram.com" target="_blank" rel="noopener" class="ios-social-btn ios-insta-fill font-semibold px-4 py-2.5 rounded-xl text-xs sm:text-sm shadow-md hover:opacity-95 transition">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-4 h-4 sm:w-[18px] sm:h-[18px]" aria-hidden="true">
+                                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                            <a id="hero-fb-btn" href="https://facebook.com" target="_blank" rel="noopener" class="ios-social-btn ios-fb-fill font-semibold px-4 py-2.5 rounded-xl text-xs sm:text-sm shadow-md hover:opacity-95 transition">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-4 h-4 sm:w-[18px] sm:h-[18px]" aria-hidden="true">
+                                    <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/>
+                                </svg>
+                                <span>Facebook</span>
+                            </a>
+                            <button onclick="openCarModal()" id="hero-add-car-btn" class="hidden bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm items-center gap-2 shadow-lg transition">
+                                <i data-lucide="plus" class="w-4 h-4"></i> + Add Car
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Prominent Brand Emblem on Desktop Hero -->
+                    <div id="hero-logo-box" class="hidden lg:flex w-40 h-40 rounded-full bg-black border-4 border-sky-500 shadow-[0_0_40px_rgba(14,165,233,0.3)] items-center justify-center overflow-hidden shrink-0">
+                        <svg viewBox="0 0 200 200" class="w-full h-full">
+                            <circle cx="100" cy="100" r="98" fill="#05070a"/>
+                            <circle cx="100" cy="100" r="93" fill="none" stroke="#0ea5e9" stroke-width="4.5"/>
+                            <path d="M36 86 Q95 52 158 84 Q126 73 94 78 Q66 82 36 86 Z" fill="#ffffff"/>
+                            <path d="M55 86 Q102 68 152 87 Q122 80 94 84 Z" fill="#0ea5e9"/>
+                            <polygon points="145,87 166,89 156,95" fill="#0ea5e9"/>
+                            <path d="M35 88 L68 88 Q82 88 79 102 Q76 115 60 115 L46 115 L42 132 L29 132 L36 101 L24 101 L26 94 L38 94 Z" fill="#0ea5e9"/>
+                            <path d="M49 96 L62 96 Q68 96 67 102 Q66 107 59 107 L47 107 Z" fill="#05070a"/>
+                            <text x="78" y="121" fill="#ffffff" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-style="italic" font-size="31" letter-spacing="1">RIME</text>
+                            <line x1="26" y1="138" x2="48" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                            <text x="100" y="142" text-anchor="middle" fill="#0ea5e9" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" letter-spacing="2.5">CAR LEASE</text>
+                            <line x1="152" y1="138" x2="174" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter & Search Bar -->
+            <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col sm:flex-row gap-3 justify-between items-center">
+                <div class="relative w-full sm:w-80">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="car-search" oninput="renderCars()" placeholder="വണ്ടിയുടെ പേര്, മോഡൽ തിരയുക..." class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto overflow-x-auto pb-1 sm:pb-0">
+                    <button onclick="setFuelFilter('ALL')" class="fuel-filter-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white whitespace-nowrap">എല്ലാം (All)</button>
+                    <button onclick="setFuelFilter('Petrol')" class="fuel-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 whitespace-nowrap">Petrol</button>
+                    <button onclick="setFuelFilter('Diesel')" class="fuel-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 whitespace-nowrap">Diesel</button>
+                    <button onclick="setFuelFilter('Electric / Hybrid')" class="fuel-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 whitespace-nowrap">EV / Hybrid</button>
+                </div>
+            </div>
+
+            <!-- Available Cars Count -->
+            <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span>Available Stock</span>
+                    <span id="available-count-badge" class="px-2.5 py-0.5 text-xs font-extrabold bg-sky-100 text-sky-700 rounded-full">0</span>
+                </h3>
+                <button onclick="openCarModal()" id="inline-add-car-btn" class="hidden text-xs font-bold bg-slate-900 text-white px-3.5 py-2 rounded-xl items-center gap-1.5 hover:bg-slate-800">
+                    <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add Car
+                </button>
+            </div>
+
+            <!-- Cars Grid -->
+            <div id="cars-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <!-- Empty State for Cars -->
+            <div id="cars-empty-state" class="hidden bg-white rounded-3xl border border-dashed border-slate-300 p-12 text-center space-y-3">
+                <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto">
+                    <i data-lucide="car" class="w-7 h-7"></i>
+                </div>
+                <h4 class="text-lg font-bold text-slate-800">നിലവിൽ വണ്ടികൾ ഒന്നും ലിസ്റ്റ് ചെയ്തിട്ടില്ല</h4>
+                <p class="text-sm text-slate-500 max-w-md mx-auto">പുതിയ സ്റ്റോക്ക് വിവരങ്ങൾക്കായി ഞങ്ങളുടെ WhatsApp ഗ്രൂപ്പിൽ ജോയിൻ ചെയ്യുക.</p>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- PAGE 2: HAPPY CUSTOMERS (സെയിൽ ആയ ഹാപ്പി കസ്റ്റമേഴ്സ്)       -->
+        <!-- ========================================================= -->
+        <section id="section-customers" class="page-section hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 md:p-8 border border-slate-200/80 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                <div class="space-y-1.5">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        <i data-lucide="award" class="w-3.5 h-3.5"></i> 100% Customer Satisfaction
+                    </span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">
+                        നമ്മുടെ ഹാപ്പി കസ്റ്റമേഴ്സ് (Delivered Cars)
+                    </h2>
+                    <p class="text-sm text-slate-600">
+                        PRIME CAR LEASE-ൽ നിന്നും വിശ്വസ്തതയോടെ വാഹനങ്ങൾ സ്വന്തമാക്കിയ സന്തുഷ്ടരായ ഉപഭോക്താക്കൾ.
+                    </p>
+                </div>
+                <button onclick="openCustomerModal()" id="page-add-customer-btn" class="hidden bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-3 rounded-xl text-sm items-center gap-2 shadow-md transition shrink-0">
+                    <i data-lucide="camera" class="w-4 h-4"></i> പുതിയ കസ്റ്റമർ ഫോട്ടോ ചേർക്കുക
+                </button>
+            </div>
+
+            <!-- Happy Customers Grid -->
+            <div id="customers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <!-- Empty State for Customers -->
+            <div id="customers-empty-state" class="hidden bg-white rounded-3xl border border-dashed border-slate-300 p-12 text-center space-y-3">
+                <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-500 flex items-center justify-center mx-auto">
+                    <i data-lucide="smile" class="w-7 h-7"></i>
+                </div>
+                <h4 class="text-lg font-bold text-slate-800">ഹാപ്പി കസ്റ്റമേഴ്സ് ഗാലറി</h4>
+                <p class="text-sm text-slate-500 max-w-md mx-auto">ഞങ്ങളിൽ നിന്നും വാഹനങ്ങൾ സ്വന്തമാക്കിയ സന്തുഷ്ടരായ കസ്റ്റമേഴ്സിന്റെ വിവരങ്ങൾ ഉടൻ അപ്‌ലോഡ് ചെയ്യുന്നതാണ്.</p>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- PAGE 3: ABOUT US & SOCIAL COMMUNITY (വിവരങ്ങൾ & സോഷ്യൽ മീഡിയ) -->
+        <!-- ========================================================= -->
+        <section id="section-about" class="page-section hidden space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Left/Main About Info Card -->
+                <div class="lg:col-span-2 bg-white rounded-3xl p-6 md:p-8 border border-slate-200/80 shadow-sm space-y-6">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div id="about-logo-container" class="w-16 h-16 rounded-full bg-black border-2 border-sky-500 flex items-center justify-center overflow-hidden shadow-md shrink-0">
+                                <svg viewBox="0 0 200 200" class="w-full h-full">
+                                    <circle cx="100" cy="100" r="98" fill="#05070a"/>
+                                    <circle cx="100" cy="100" r="93" fill="none" stroke="#0ea5e9" stroke-width="4.5"/>
+                                    <path d="M36 86 Q95 52 158 84 Q126 73 94 78 Q66 82 36 86 Z" fill="#ffffff"/>
+                                    <path d="M55 86 Q102 68 152 87 Q122 80 94 84 Z" fill="#0ea5e9"/>
+                                    <polygon points="145,87 166,89 156,95" fill="#0ea5e9"/>
+                                    <path d="M35 88 L68 88 Q82 88 79 102 Q76 115 60 115 L46 115 L42 132 L29 132 L36 101 L24 101 L26 94 L38 94 Z" fill="#0ea5e9"/>
+                                    <path d="M49 96 L62 96 Q68 96 67 102 Q66 107 59 107 L47 107 Z" fill="#05070a"/>
+                                    <text x="78" y="121" fill="#ffffff" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-style="italic" font-size="31" letter-spacing="1">RIME</text>
+                                    <line x1="26" y1="138" x2="48" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                                    <text x="100" y="142" text-anchor="middle" fill="#0ea5e9" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" letter-spacing="2.5">CAR LEASE</text>
+                                    <line x1="152" y1="138" x2="174" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-sky-600">About Our Dealership</span>
+                                <h2 id="about-title-display" class="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 mt-0.5">
+                                    PRIME CAR LEASE — വിശ്വസ്തതയുടെ പര്യായം
+                                </h2>
+                            </div>
+                        </div>
+                        <button onclick="openAboutEditModal()" id="edit-about-btn" class="hidden bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold px-3.5 py-2 rounded-xl text-xs items-center gap-1.5 shrink-0">
+                            <i data-lucide="edit-3" class="w-3.5 h-3.5"></i> Edit Details
+                        </button>
+                    </div>
+
+                    <p id="about-desc-display" class="text-slate-600 text-sm md:text-base leading-relaxed whitespace-pre-line">
+                        കേരളത്തിലെ ഏറ്റവും മികച്ചതും വിശ്വസ്തവുമായ പ്രീ-ഓൺഡ് കാർ ഷോറൂമുകളിൽ ഒന്നാണ് PRIME CAR LEASE. കൃത്യമായ സർവീസ് ഹിസ്റ്ററിയുള്ള, ക്വാളിറ്റി ചെക്കിംഗ് പൂർത്തിയാക്കിയ വാഹനങ്ങൾ മാത്രമാണ് ഞങ്ങൾ ഉപഭോക്താക്കളിലേക്ക് എത്തിക്കുന്നത്. 
+
+                        വാഹനങ്ങൾ വാങ്ങുന്നതിനും വിൽക്കുന്നതിനും എക്സ്ചേഞ്ച് ചെയ്യുന്നതിനും കുറഞ്ഞ പലിശ നിരക്കിൽ ലോൺ സൗകര്യങ്ങൾ ലഭ്യമാക്കുന്നതിനും ഞങ്ങൾ നിങ്ങളെ സഹായിക്കുന്നു.
+                    </p>
+
+                    <!-- Social Media & WhatsApp Community Join Section -->
+                    <div class="pt-2 space-y-3">
+                        <h3 class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+                            <i data-lucide="share-2" class="w-4 h-4 text-sky-600"></i>
+                            <span>ഞങ്ങളുടെ പേജുകളിലും ഗ്രൂപ്പിലും ജോയിൻ ചെയ്യൂ (Connect With Us)</span>
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <!-- WhatsApp Group Card -->
+                            <a id="about-wagroup-card" href="https://chat.whatsapp.com" target="_blank" rel="noopener" class="ios-social-btn p-4 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition flex items-center justify-start gap-3.5 group">
+                                <div class="ios-social-btn ios-wa-fill w-11 h-11 rounded-xl shrink-0 shadow-sm group-hover:scale-105 transition">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-5 h-5" aria-hidden="true">
+                                        <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.28-.92-2.44.04-1.16.62-1.72.86-1.96.24-.24.51-.29.68-.29.17 0 .34 0 .49.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.28.02.44-.09.17-.14.27-.27.42-.14.15-.29.33-.41.44-.14.13-.28.27-.12.53.16.26.72 1.19 1.55 1.93 1.06.95 1.96 1.25 2.24 1.39.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.62-.14.25.09 1.58.75 1.85.88.27.13.45.2.52.31Z"/>
+                                        <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.03-1.32A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.99.78.8-2.91-.2-.31A8.2 8.2 0 1 1 12 20.2Z"/>
+                                    </svg>
+                                </div>
+                                <div class="text-left min-w-0">
+                                    <p class="font-extrabold text-slate-900 text-sm truncate">WhatsApp Group</p>
+                                    <p class="text-xs text-emerald-700 font-semibold truncate">ഗ്രൂപ്പിൽ ജോയിൻ ചെയ്യാം →</p>
+                                </div>
+                            </a>
+
+                            <!-- Instagram Page Card -->
+                            <a id="about-insta-card" href="https://instagram.com" target="_blank" rel="noopener" class="ios-social-btn p-4 rounded-2xl bg-pink-50 hover:bg-pink-100 border border-pink-200 transition flex items-center justify-start gap-3.5 group">
+                                <div class="ios-social-btn ios-insta-fill w-11 h-11 rounded-xl shrink-0 shadow-sm group-hover:scale-105 transition">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-5 h-5" aria-hidden="true">
+                                        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                                    </svg>
+                                </div>
+                                <div class="text-left min-w-0">
+                                    <p class="font-extrabold text-slate-900 text-sm truncate">Instagram Page</p>
+                                    <p class="text-xs text-pink-700 font-semibold truncate">ഫോളോ ചെയ്യുക →</p>
+                                </div>
+                            </a>
+
+                            <!-- Facebook Page Card -->
+                            <a id="about-fb-card" href="https://facebook.com" target="_blank" rel="noopener" class="ios-social-btn p-4 rounded-2xl bg-blue-50 hover:bg-blue-100 border border-blue-200 transition flex items-center justify-start gap-3.5 group">
+                                <div class="ios-social-btn ios-fb-fill w-11 h-11 rounded-xl shrink-0 shadow-sm group-hover:scale-105 transition">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-5 h-5" aria-hidden="true">
+                                        <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/>
+                                    </svg>
+                                </div>
+                                <div class="text-left min-w-0">
+                                    <p class="font-extrabold text-slate-900 text-sm truncate">Facebook Page</p>
+                                    <p class="text-xs text-blue-700 font-semibold truncate">പേജ് സന്ദർശിക്കാം →</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Key Highlights / Services -->
+                    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">100% Genuine Papers</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">ക്ലിയർ ആർ.സി (RC), ഇൻഷുറൻസ്, എൻ.ഒ.സി (NOC) പേപ്പറുകൾ.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="banknote" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Easy Car Loan / Finance</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">കുറഞ്ഞ ഡൗൺ പേയ്മെന്റിൽ വേഗത്തിലുള്ള ബാങ്ക് ലോൺ സൗകര്യം.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="repeat" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Best Exchange Value</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">നിങ്ങളുടെ പഴയ വാഹനത്തിന് വിപണിയിലെ ഏറ്റവും മികച്ച വില.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="wrench" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Certified Inspection</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">വിദഗ്ധ മെക്കാനിക്കുകൾ പരിശോധിച്ച മികച്ച കണ്ടീഷൻ വാഹനങ്ങൾ.</p>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- Right Contact & Location Card -->
+                <div class="bg-slate-950 text-white rounded-3xl p-6 md:p-8 shadow-xl flex flex-col justify-between space-y-6 border border-slate-800">
+                    <div class="space-y-5">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Contact & Location</span>
+                            <h3 class="text-xl font-extrabold mt-1">നേരിട്ട് ബന്ധപ്പെടാം</h3>
+                        </div>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-sky-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="font-semibold text-slate-200">ഷോറൂം വിലാസം (Address):</p>
+                                    <p id="about-address-display" class="text-slate-400 mt-0.5">Main Road, Near Bus Stand, Malappuram, Kerala - 676525</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="phone-call" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="font-semibold text-slate-200">ഫോൺ / വാട്സ്ആപ്പ് (Phone):</p>
+                                    <p id="about-phone-display" class="text-slate-300 font-bold text-base mt-0.5">+91 98765 43210</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="clock" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="font-semibold text-slate-200">പ്രവർത്തന സമയം (Working Hours):</p>
+                                    <p id="about-hours-display" class="text-slate-400 mt-0.5">തിങ്കൾ - ശനി: 9:30 AM – 7:30 PM<br>ഞായർ: ബുക്കിംഗ് പ്രകാരം</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2.5 pt-4 border-t border-slate-800">
+                        <a id="about-whatsapp-link" href="https://wa.me/919876543210" target="_blank" class="ios-social-btn ios-wa-fill w-full font-bold py-3 px-4 rounded-2xl shadow-lg hover:opacity-95 transition text-sm">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-[18px] h-[18px]" aria-hidden="true">
+                                <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.28-.92-2.44.04-1.16.62-1.72.86-1.96.24-.24.51-.29.68-.29.17 0 .34 0 .49.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.28.02.44-.09.17-.14.27-.27.42-.14.15-.29.33-.41.44-.14.13-.28.27-.12.53.16.26.72 1.19 1.55 1.93 1.06.95 1.96 1.25 2.24 1.39.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.62-.14.25.09 1.58.75 1.85.88.27.13.45.2.52.31Z"/>
+                                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.03-1.32A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.99.78.8-2.91-.2-.31A8.2 8.2 0 1 1 12 20.2Z"/>
+                            </svg>
+                            <span>WhatsApp-ൽ മെസ്സേജ് അയക്കാം</span>
+                        </a>
+                        <a id="about-call-link" href="tel:+919876543210" class="ios-social-btn w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-4 rounded-2xl transition text-sm">
+                            <i data-lucide="phone" class="w-4 h-4 shrink-0"></i>
+                            <span>ഇപ്പോൾ വിളിക്കുക (Call Now)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Public Footer with Social Links + Hidden Admin Triggers -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-8 border-t border-slate-200/80 space-y-4">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div id="footer-logo-container" class="w-9 h-9 rounded-full bg-black border border-sky-500 flex items-center justify-center overflow-hidden shrink-0">
+                    <svg viewBox="0 0 200 200" class="w-full h-full">
+                        <circle cx="100" cy="100" r="98" fill="#05070a"/>
+                        <circle cx="100" cy="100" r="93" fill="none" stroke="#0ea5e9" stroke-width="5"/>
+                        <path d="M36 86 Q95 52 158 84 Q126 73 94 78 Q66 82 36 86 Z" fill="#ffffff"/>
+                        <path d="M35 88 L68 88 Q82 88 79 102 Q76 115 60 115 L46 115 L42 132 L29 132 Z" fill="#0ea5e9"/>
+                        <text x="78" y="121" fill="#ffffff" font-family="Arial Black, sans-serif" font-weight="900" font-style="italic" font-size="31">RIME</text>
+                        <text x="100" y="142" text-anchor="middle" fill="#0ea5e9" font-family="Arial, sans-serif" font-weight="800" font-size="13.5">CAR LEASE</text>
+                    </svg>
+                </div>
+                <p id="secret-footer-trigger" onclick="handleSecretFooterTap()" class="select-none cursor-default text-xs text-slate-500 font-medium">
+                    © 2026 <span id="footer-dealer-name" class="font-bold text-slate-700">PRIME CAR LEASE</span>. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Social & Community Links in Footer -->
+            <div class="flex flex-wrap items-center justify-center gap-2">
+                <a id="footer-insta-link" href="https://instagram.com" target="_blank" rel="noopener" class="ios-social-btn ios-insta-fill px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm hover:opacity-95 transition">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-3.5 h-3.5" aria-hidden="true">
+                        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                    </svg>
+                    <span>Instagram</span>
+                </a>
+                <a id="footer-fb-link" href="https://facebook.com" target="_blank" rel="noopener" class="ios-social-btn ios-fb-fill px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm hover:opacity-95 transition">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-3.5 h-3.5" aria-hidden="true">
+                        <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/>
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+                <a id="footer-wagroup-link" href="https://chat.whatsapp.com" target="_blank" rel="noopener" class="ios-social-btn ios-wa-fill px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm hover:opacity-95 transition">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-3.5 h-3.5" aria-hidden="true">
+                        <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.28-.92-2.44.04-1.16.62-1.72.86-1.96.24-.24.51-.29.68-.29.17 0 .34 0 .49.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.28.02.44-.09.17-.14.27-.27.42-.14.15-.29.33-.41.44-.14.13-.28.27-.12.53.16.26.72 1.19 1.55 1.93 1.06.95 1.96 1.25 2.24 1.39.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.62-.14.25.09 1.58.75 1.85.88.27.13.45.2.52.31Z"/>
+                        <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.03-1.32A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.99.78.8-2.91-.2-.31A8.2 8.2 0 1 1 12 20.2Z"/>
+                    </svg>
+                    <span>WhatsApp Group</span>
+                </a>
+                <button onclick="openAdminLoginModal()" aria-label="Staff Login" class="text-slate-300/70 hover:text-slate-500 transition p-1.5 ml-1">
+                    <i data-lucide="lock" class="w-3.5 h-3.5"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-slate-200 px-2 py-1.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
+        <div class="grid grid-cols-3 gap-1">
+            <button onclick="switchTab('available')" id="mob-tab-available" class="mob-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl text-sky-600 bg-sky-50 font-bold">
+                <i data-lucide="car" class="w-5 h-5"></i>
+                <span class="text-[11px] mt-1">വണ്ടികൾ (Cars)</span>
+            </button>
+            <button onclick="switchTab('customers')" id="mob-tab-customers" class="mob-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl text-slate-500 font-medium">
+                <i data-lucide="smile" class="w-5 h-5"></i>
+                <span class="text-[11px] mt-1">കസ്റ്റമേഴ്സ്</span>
+            </button>
+            <button onclick="switchTab('about')" id="mob-tab-about" class="mob-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl text-slate-500 font-medium">
+                <i data-lucide="info" class="w-5 h-5"></i>
+                <span class="text-[11px] mt-1">വിവരങ്ങൾ & ഗ്രൂപ്പ്</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========================================================= -->
+    <!-- MODAL 1: ADD / EDIT CAR MODAL                             -->
+    <!-- ========================================================= -->
+    <div id="car-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 md:p-7 shadow-2xl space-y-5 my-auto max-h-[92vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                    <h3 id="car-modal-title" class="text-lg font-extrabold text-slate-900">പുതിയ വണ്ടി ചേർക്കുക (Add Car)</h3>
+                    <p class="text-xs text-slate-500">വണ്ടിയുടെ ഫോട്ടോയും വിവരങ്ങളും താഴെ നൽകുക</p>
+                </div>
+                <button onclick="closeCarModal()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <form id="car-form" onsubmit="saveCar(event)" class="space-y-4">
+                <input type="hidden" id="car-id">
+                
+                <div class="space-y-2">
+                    <label class="block text-xs font-bold text-slate-700">വണ്ടിയുടെ ഫോട്ടോ (Upload Photo or Image URL)</label>
+                    <div class="flex flex-col sm:flex-row gap-2">
+                        <label class="flex-1 cursor-pointer bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 border-dashed rounded-xl px-4 py-2.5 text-xs font-bold flex items-center justify-center gap-2 transition">
+                            <i data-lucide="upload" class="w-4 h-4"></i>
+                            <span>ഫോണിൽ/PC-യിൽ നിന്ന് തിരഞ്ഞെടുക്കുക</span>
+                            <input type="file" id="car-image-file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'car-image-url', 'car-preview-img')">
+                        </label>
+                    </div>
+                    <input type="text" id="car-image-url" placeholder="അല്ലെങ്കിൽ ഫോട്ടോ ലിങ്ക് (URL) ഇവിടെ പേസ്റ്റ് ചെയ്യുക..." class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-sky-500" oninput="updatePreview('car-image-url', 'car-preview-img')">
+                    <img id="car-preview-img" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80" alt="Preview" class="w-full h-36 object-cover rounded-xl border border-slate-200">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">വണ്ടിയുടെ പേര് & മോഡൽ *</label>
+                        <input type="text" id="car-name" required placeholder="ഉദാ: Maruti Swift VXi" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">വില (Price ₹) *</label>
+                        <input type="text" id="car-price" required placeholder="ഉദാ: ₹ 5,45,000" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">ഇന്ധനം (Fuel)</label>
+                        <select id="car-fuel" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                            <option value="Petrol">Petrol</option>
+                            <option value="Diesel">Diesel</option>
+                            <option value="Electric / Hybrid">Electric / Hybrid</option>
+                            <option value="CNG">CNG</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">ഗിയർ (Gear)</label>
+                        <select id="car-transmission" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                            <option value="Manual">Manual</option>
+                            <option value="Automatic">Automatic</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">വർഷം (Year) *</label>
+                        <input type="number" id="car-year" required placeholder="2021" min="1995" max="2027" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">ലീസ്റ്റ് കാലാവധി (Lease Period) *</label>
+                        <input type="text" id="car-lease-period" required placeholder="ഉദാ: 3 - 6 Months" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">സ്ഥലം (Place) *</label>
+                        <input type="text" id="car-place" required placeholder="ഉദാ: മഞ്ചേരി / KL-10" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">കൂടുതൽ വിവരങ്ങൾ (Short Note)</label>
+                    <input type="text" id="car-note" placeholder="ഉദാ: New Tyres, Full Showroom Service, KL-10 Reg" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                </div>
+
+                <div class="flex gap-3 pt-2">
+                    <button type="button" onclick="closeCarModal()" class="flex-1 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">Cancel</button>
+                    <button type="submit" class="flex-1 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-lg">Save Car (സേവ് ചെയ്യുക)</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODAL 2: ADD HAPPY CUSTOMER MODAL                         -->
+    <!-- ========================================================= -->
+    <div id="customer-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5 my-auto">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                    <h3 class="text-lg font-extrabold text-slate-900">ഹാപ്പി കസ്റ്റമർ ചേർക്കുക</h3>
+                    <p class="text-xs text-slate-500">വണ്ടി ഡെലിവറി ചെയ്ത ഫോട്ടോയും വിവരങ്ങളും</p>
+                </div>
+                <button onclick="closeCustomerModal()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <form id="customer-form" onsubmit="saveCustomer(event)" class="space-y-4">
+                <div class="space-y-2">
+                    <label class="block text-xs font-bold text-slate-700">ഡെലിവറി ഫോട്ടോ (Delivery Photo)</label>
+                    <label class="cursor-pointer bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 border-dashed rounded-xl px-4 py-2.5 text-xs font-bold flex items-center justify-center gap-2 transition">
+                        <i data-lucide="camera" class="w-4 h-4"></i>
+                        <span>ഫോട്ടോ തിരഞ്ഞെടുക്കുക (Upload Photo)</span>
+                        <input type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'cust-image-url', 'cust-preview-img')">
+                    </label>
+                    <input type="text" id="cust-image-url" placeholder="അല്ലെങ്കിൽ ഫോട്ടോ ലിങ്ക് (URL) നൽകുക..." class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs" oninput="updatePreview('cust-image-url', 'cust-preview-img')">
+                    <img id="cust-preview-img" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Customer Preview" class="w-full h-36 object-cover rounded-xl border border-slate-200">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">കസ്റ്റമറുടെ പേര് & സ്ഥലം *</label>
+                    <input type="text" id="cust-name" required placeholder="ഉദാ: അബ്ദുൾ റഹ്മാൻ, മഞ്ചേരി" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">വാങ്ങിയ വണ്ടി (Car Model) *</label>
+                    <input type="text" id="cust-car" required placeholder="ഉദാ: Hyundai Creta SX" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">അഭിപ്രായം / കുറിപ്പ് (Feedback)</label>
+                    <textarea id="cust-review" rows="2" placeholder="ഉദാ: വളരെ നല്ല സർവീസും ക്ലീൻ പേപ്പറുകളും. നന്ദി!" class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm"></textarea>
+                </div>
+
+                <div class="flex gap-3 pt-2">
+                    <button type="button" onclick="closeCustomerModal()" class="flex-1 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">Cancel</button>
+                    <button type="submit" class="flex-1 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-lg">Add Customer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODAL 3: EDIT DEALERSHIP DETAILS, LOGO & SOCIAL LINKS     -->
+    <!-- ========================================================= -->
+    <div id="about-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-5 my-auto max-h-[92vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                    <h3 class="text-lg font-extrabold text-slate-900">സ്ഥാപനത്തിന്റെ വിവരങ്ങളും ലിങ്കുകളും</h3>
+                    <p class="text-xs text-slate-500">ലോഗോ, Instagram, Facebook, WhatsApp ഗ്രൂപ്പ് ലിങ്കുകൾ</p>
+                </div>
+                <button onclick="closeAboutEditModal()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <form onsubmit="saveAboutDetails(event)" class="space-y-4">
+                <!-- Logo Upload Option -->
+                <div class="p-3.5 bg-slate-50 rounded-2xl border border-slate-200/80 space-y-2">
+                    <label class="block text-xs font-bold text-slate-700">ഗ്രൂപ്പ് / ഷോറൂം ലോഗോ (Custom Logo Image)</label>
+                    <div class="flex items-center gap-3">
+                        <label class="flex-1 cursor-pointer bg-white hover:bg-sky-50 text-sky-700 border border-sky-200 border-dashed rounded-xl px-3 py-2 text-xs font-bold flex items-center justify-center gap-2 transition">
+                            <i data-lucide="image" class="w-4 h-4"></i>
+                            <span>ലോഗോ ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="handleLogoUpload(event)">
+                        </label>
+                        <button type="button" onclick="resetDefaultLogo()" class="px-3 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-bold">Default Logo</button>
+                    </div>
+                    <input type="hidden" id="edit-dealer-logo">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">സ്ഥാപനത്തിന്റെ പേര് (Showroom Name)</label>
+                    <input type="text" id="edit-dealer-name" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm">
+                </div>
+
+                <!-- Social Media & WhatsApp Group Links -->
+                <div class="p-3.5 bg-sky-50/60 rounded-2xl border border-sky-100 space-y-3">
+                    <p class="text-xs font-extrabold text-sky-900">സോഷ്യൽ മീഡിയ & WhatsApp ഗ്രൂപ്പ് ലിങ്കുകൾ</p>
+                    <div>
+                        <label class="block text-[11px] font-bold text-emerald-800 mb-1">WhatsApp Group Invite Link</label>
+                        <input type="url" id="edit-dealer-wagroup" placeholder="https://chat.whatsapp.com/..." class="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <div>
+                            <label class="block text-[11px] font-bold text-pink-800 mb-1">Instagram Page URL</label>
+                            <input type="url" id="edit-dealer-insta" placeholder="https://instagram.com/yourpage" class="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-blue-800 mb-1">Facebook Page URL</label>
+                            <input type="url" id="edit-dealer-fb" placeholder="https://facebook.com/yourpage" class="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs">
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">വിവരണം (About Description)</label>
+                    <textarea id="edit-dealer-desc" rows="3" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm"></textarea>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">ഫോൺ / വാട്സ്ആപ്പ് നമ്പർ</label>
+                        <input type="text" id="edit-dealer-phone" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">പ്രവർത്തന സമയം</label>
+                        <input type="text" id="edit-dealer-hours" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">വിലാസം (Address)</label>
+                    <input type="text" id="edit-dealer-address" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm">
+                </div>
+                <div class="flex gap-3 pt-2">
+                    <button type="button" onclick="closeAboutEditModal()" class="flex-1 py-3 rounded-xl bg-slate-100 text-slate-700 font-bold text-sm">Cancel</button>
+                    <button type="submit" class="flex-1 py-3 rounded-xl bg-slate-900 text-white font-bold text-sm">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODAL 4: CONFIRMATION / MARK AS SOLD MODAL                -->
+    <!-- ========================================================= -->
+    <div id="confirm-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4 text-center">
+            <div id="confirm-icon-box" class="w-12 h-12 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center mx-auto">
+                <i data-lucide="trash-2" class="w-6 h-6"></i>
+            </div>
+            <h3 id="confirm-title" class="text-lg font-extrabold text-slate-900">ഉറപ്പാണോ?</h3>
+            <p id="confirm-message" class="text-sm text-slate-600">ഈ വണ്ടി ലിസ്റ്റിൽ നിന്നും നീക്കം ചെയ്യണോ?</p>
+            <div class="flex gap-3 pt-2">
+                <button onclick="closeConfirmModal()" class="flex-1 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">വേണ്ട (Cancel)</button>
+                <button id="confirm-yes-btn" class="flex-1 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm">അതെ (Yes)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODAL 5: ADMIN PIN LOGIN MODAL (Hidden from public)       -->
+    <!-- ========================================================= -->
+    <div id="admin-login-modal" class="fixed inset-0 z-50 hidden bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 md:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center">
+                        <i data-lucide="shield-alert" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-extrabold text-slate-900">Owner / Admin Login</h3>
+                        <p class="text-[11px] text-slate-500">എഡിറ്റ് ചെയ്യാൻ രഹസ്യ PIN നൽകുക</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminLoginModal()" class="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <form onsubmit="verifyAdminPin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">Enter Admin PIN / Password</label>
+                    <input type="password" id="admin-pin-input" required placeholder="••••" autocomplete="off" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-center text-lg font-extrabold tracking-widest focus:outline-none focus:ring-2 focus:ring-sky-600">
+                    <p id="pin-error-msg" class="hidden text-xs font-bold text-red-600 mt-1.5 text-center">തെറ്റായ PIN ആണ്! വീണ്ടും ശ്രമിക്കുക.</p>
+                </div>
+
+                <div class="bg-sky-50/70 border border-sky-100 rounded-xl p-3 text-[11px] text-slate-600 leading-relaxed">
+                    <span class="font-bold text-sky-800">Default PIN: 1234</span> (ലോഗിൻ ചെയ്ത ശേഷം മുകളിലുള്ള <b>Change PIN</b> വഴി നിങ്ങൾക്ക് സ്വന്തം പാസ്‌വേഡ് സെറ്റ് ചെയ്യാം).
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                    <i data-lucide="unlock" class="w-4 h-4 text-amber-400"></i>
+                    <span>Unlock Admin Panel</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODAL 6: CHANGE ADMIN PIN MODAL                           -->
+    <!-- ========================================================= -->
+    <div id="pin-settings-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <h3 class="text-base font-extrabold text-slate-900">അഡ്മിൻ PIN മാറ്റുക</h3>
+                <button onclick="closePinSettingsModal()" class="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <form onsubmit="saveNewAdminPin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">പുതിയ PIN / പാസ്‌വേഡ് (കുറഞ്ഞത് 4 അക്കങ്ങൾ)</label>
+                    <input type="text" id="new-admin-pin-input" required minlength="4" placeholder="ഉദാ: 7860" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sky-500">
+                </div>
+                <div class="flex gap-2">
+                    <button type="button" onclick="closePinSettingsModal()" class="flex-1 py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">Cancel</button>
+                    <button type="submit" class="flex-1 py-2.5 rounded-xl bg-slate-900 text-white font-bold text-xs">Save New PIN</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // DEFAULT LOGO SVG MARKUP (PRIME CAR LEASE)
+        // ==========================================
+        const DEFAULT_LOGO_SVG = `
+            <svg viewBox="0 0 200 200" class="w-full h-full">
+                <circle cx="100" cy="100" r="98" fill="#05070a"/>
+                <circle cx="100" cy="100" r="93" fill="none" stroke="#0ea5e9" stroke-width="4.5"/>
+                <path d="M36 86 Q95 52 158 84 Q126 73 94 78 Q66 82 36 86 Z" fill="#ffffff"/>
+                <path d="M55 86 Q102 68 152 87 Q122 80 94 84 Z" fill="#0ea5e9"/>
+                <polygon points="145,87 166,89 156,95" fill="#0ea5e9"/>
+                <path d="M35 88 L68 88 Q82 88 79 102 Q76 115 60 115 L46 115 L42 132 L29 132 L36 101 L24 101 L26 94 L38 94 Z" fill="#0ea5e9"/>
+                <path d="M49 96 L62 96 Q68 96 67 102 Q66 107 59 107 L47 107 Z" fill="#05070a"/>
+                <text x="78" y="121" fill="#ffffff" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-style="italic" font-size="31" letter-spacing="1">RIME</text>
+                <line x1="26" y1="138" x2="48" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+                <text x="100" y="142" text-anchor="middle" fill="#0ea5e9" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" letter-spacing="2.5">CAR LEASE</text>
+                <line x1="152" y1="138" x2="174" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+            </svg>
+        `;
+
+        // ==========================================
+        // INITIAL SAMPLE DATA
+        // ==========================================
+        const DEFAULT_CARS = [
+            {
+                id: 'car-1',
+                name: 'Maruti Suzuki Swift VXi',
+                price: '₹ 5,65,000',
+                year: '2021',
+                leasePeriod: '3 - 6 Months',
+                place: 'മഞ്ചേരി (KL-10)',
+                fuel: 'Petrol',
+                transmission: 'Manual',
+                note: 'Showroom Service • New Tyres • Clean Papers',
+                image: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80',
+                createdAt: Date.now() - 3000
+            },
+            {
+                id: 'car-2',
+                name: 'Hyundai Creta SX Diesel',
+                price: '₹ 11,40,000',
+                year: '2020',
+                leasePeriod: '6 - 12 Months',
+                place: 'പെരിന്തൽമണ്ണ (KL-53)',
+                fuel: 'Diesel',
+                transmission: 'Manual',
+                note: 'Panoramic Sunroof • Full Insurance • Top End',
+                image: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80',
+                createdAt: Date.now() - 2000
+            },
+            {
+                id: 'car-3',
+                name: 'Toyota Innova Crysta 2.4 G',
+                price: '₹ 16,90,000',
+                year: '2019',
+                leasePeriod: '1 - 3 Months',
+                place: 'കോഴിക്കോട് (KL-11)',
+                fuel: 'Diesel',
+                transmission: 'Manual',
+                note: '7 Seater • Captain Seats • Well Maintained',
+                image: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80',
+                createdAt: Date.now() - 1000
+            }
+        ];
+
+        const DEFAULT_CUSTOMERS = [
+            {
+                id: 'cust-1',
+                name: 'മുഹമ്മദ് ഷാഫി, മഞ്ചേരി',
+                car: 'Hyundai i20 Sportz',
+                review: 'വളരെ നല്ല പെരുമാറ്റവും കൃത്യമായ പേപ്പർ വർക്കുകളും. വണ്ടി എടുത്തതിൽ പൂർണ്ണ തൃപ്തനാണ്!',
+                image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80',
+                createdAt: Date.now() - 2000
+            },
+            {
+                id: 'cust-2',
+                name: 'അരുൺ കുമാർ & കുടുംബം, പെരിന്തൽമണ്ണ',
+                car: 'Maruti Baleno Alpha',
+                review: 'ന്യായമായ വിലയും വേഗത്തിലുള്ള ലോൺ സൗകര്യവും ലഭിച്ചു. നന്ദി PRIME CAR LEASE.',
+                image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+                createdAt: Date.now() - 1000
+            }
+        ];
+
+        const DEFAULT_ABOUT = {
+            name: 'PRIME CAR LEASE',
+            title: 'PRIME CAR LEASE — വിശ്വസ്തതയുടെ പര്യായം',
+            description: 'കേരളത്തിലെ ഏറ്റവും മികച്ചതും വിശ്വസ്തവുമായ പ്രീ-ഓൺഡ് കാർ ഷോറൂമുകളിൽ ഒന്നാണ് PRIME CAR LEASE. കൃത്യമായ സർവീസ് ഹിസ്റ്ററിയുള്ള, ക്വാളിറ്റി ചെക്കിംഗ് പൂർത്തിയാക്കിയ വാഹനങ്ങൾ മാത്രമാണ് ഞങ്ങൾ ഉപഭോക്താക്കളിലേക്ക് എത്തിക്കുന്നത്.\n\nവാഹനങ്ങൾ വാങ്ങുന്നതിനും വിൽക്കുന്നതിനും എക്സ്ചേഞ്ച് ചെയ്യുന്നതിനും കുറഞ്ഞ പലിശ നിരക്കിൽ ലോൺ സൗകര്യങ്ങൾ ലഭ്യമാക്കുന്നതിനും ഞങ്ങൾ നിങ്ങളെ സഹായിക്കുന്നു.',
+            phone: '+91 98765 43210',
+            address: 'Main Road, Near Bus Stand, Malappuram, Kerala - 676525',
+            hours: 'തിങ്കൾ - ശനി: 9:30 AM – 7:30 PM | ഞായർ: ബുക്കിംഗ് പ്രകാരം',
+            whatsappGroupUrl: 'https://chat.whatsapp.com',
+            instagramUrl: 'https://instagram.com',
+            facebookUrl: 'https://facebook.com',
+            customLogo: ''
+        };
+
+        let state = {
+            cars: [...DEFAULT_CARS],
+            customers: [...DEFAULT_CUSTOMERS],
+            about: { ...DEFAULT_ABOUT },
+            adminPin: '1234',
+            isAdmin: false,
+            activeTab: 'available',
+            fuelFilter: 'ALL'
+        };
+
+        function loadFromLocalStorage() {
+            try {
+                const savedCars = localStorage.getItem('prime_dealer_cars');
+                const savedCustomers = localStorage.getItem('prime_dealer_customers');
+                const savedAbout = localStorage.getItem('prime_dealer_about');
+                const savedPin = localStorage.getItem('prime_dealer_pin');
+
+                if (savedCars) state.cars = JSON.parse(savedCars);
+                if (savedCustomers) state.customers = JSON.parse(savedCustomers);
+                if (savedAbout) state.about = { ...DEFAULT_ABOUT, ...JSON.parse(savedAbout) };
+                if (savedPin) state.adminPin = savedPin;
+            } catch (e) {
+                console.warn('LocalStorage read error:', e);
+            }
+        }
+
+        function saveToLocalStorage() {
+            try {
+                localStorage.setItem('prime_dealer_cars', JSON.stringify(state.cars));
+                localStorage.setItem('prime_dealer_customers', JSON.stringify(state.customers));
+                localStorage.setItem('prime_dealer_about', JSON.stringify(state.about));
+                localStorage.setItem('prime_dealer_pin', state.adminPin);
+            } catch (e) {
+                console.warn('LocalStorage write error:', e);
+            }
+        }
+
+        // ==========================================
+        // STRICT ADMIN TRIGGER (ONLY #admin or ?admin or Footer Trigger)
+        // ==========================================
+        let footerTapCount = 0;
+        let footerTapTimer = null;
+
+        function checkAdminRouteTrigger() {
+            const hash = (window.location.hash || '').trim().toLowerCase();
+            const search = (window.location.search || '').trim().toLowerCase();
+            if (hash === '#admin' || search === '?admin') {
+                if (!state.isAdmin) {
+                    openAdminLoginModal();
+                }
+            }
+        }
+
+        window.addEventListener('hashchange', checkAdminRouteTrigger);
+
+        window.handleSecretFooterTap = function() {
+            footerTapCount++;
+            clearTimeout(footerTapTimer);
+            footerTapTimer = setTimeout(() => {
+                footerTapCount = 0;
+            }, 1200);
+
+            if (footerTapCount >= 3) {
+                footerTapCount = 0;
+                if (state.isAdmin) {
+                    showToast('നിങ്ങൾ ഇപ്പോൾ തന്നെ Admin Mode-ലാണ്.', 'info');
+                } else {
+                    openAdminLoginModal();
+                }
+            }
+        };
+
+        window.openAdminLoginModal = function() {
+            document.getElementById('admin-pin-input').value = '';
+            document.getElementById('pin-error-msg').classList.add('hidden');
+            document.getElementById('admin-login-modal').classList.remove('hidden');
+            setTimeout(() => document.getElementById('admin-pin-input').focus(), 100);
+        };
+
+        window.closeAdminLoginModal = function() {
+            document.getElementById('admin-login-modal').classList.add('hidden');
+            if ((window.location.hash || '').toLowerCase() === '#admin') {
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+        };
+
+        window.verifyAdminPin = function(e) {
+            e.preventDefault();
+            const entered = document.getElementById('admin-pin-input').value.trim();
+            if (entered === state.adminPin) {
+                closeAdminLoginModal();
+                setAdminState(true);
+            } else {
+                const errEl = document.getElementById('pin-error-msg');
+                errEl.classList.remove('hidden');
+                document.getElementById('admin-pin-input').value = '';
+                document.getElementById('admin-pin-input').focus();
+            }
+        };
+
+        function setAdminState(active) {
+            state.isAdmin = active;
+            const banner = document.getElementById('admin-banner');
+            const heroAddBtn = document.getElementById('hero-add-car-btn');
+            const inlineAddBtn = document.getElementById('inline-add-car-btn');
+            const pageAddCustBtn = document.getElementById('page-add-customer-btn');
+            const editAboutBtn = document.getElementById('edit-about-btn');
+
+            if (active) {
+                banner.classList.remove('hidden');
+                heroAddBtn.classList.replace('hidden', 'inline-flex');
+                inlineAddBtn.classList.replace('hidden', 'inline-flex');
+                pageAddCustBtn.classList.replace('hidden', 'inline-flex');
+                editAboutBtn.classList.replace('hidden', 'inline-flex');
+                showToast('Admin Mode ഓൺ ആക്കിയിരിക്കുന്നു. ഇപ്പോൾ മാറ്റങ്ങൾ വരുത്താം!', 'info');
+            } else {
+                banner.classList.add('hidden');
+                heroAddBtn.classList.replace('inline-flex', 'hidden');
+                inlineAddBtn.classList.replace('inline-flex', 'hidden');
+                pageAddCustBtn.classList.replace('inline-flex', 'hidden');
+                editAboutBtn.classList.replace('inline-flex', 'hidden');
+                if ((window.location.hash || '').toLowerCase() === '#admin') {
+                    history.replaceState(null, '', window.location.pathname + window.location.search);
+                }
+            }
+
+            renderCars();
+            renderCustomers();
+        }
+
+        window.logoutAdmin = function() {
+            setAdminState(false);
+            showToast('Admin Mode-ൽ നിന്നും ലോഗ്ഔട്ട് ചെയ്തു.', 'info');
+        };
+
+        window.openPinSettingsModal = function() {
+            document.getElementById('new-admin-pin-input').value = '';
+            document.getElementById('pin-settings-modal').classList.remove('hidden');
+        };
+
+        window.closePinSettingsModal = function() {
+            document.getElementById('pin-settings-modal').classList.add('hidden');
+        };
+
+        window.saveNewAdminPin = function(e) {
+            e.preventDefault();
+            const newPin = document.getElementById('new-admin-pin-input').value.trim();
+            if (newPin.length < 4) return;
+            state.adminPin = newPin;
+            saveToLocalStorage();
+            closePinSettingsModal();
+            showToast('പുതിയ Admin PIN സേവ് ചെയ്തു!', 'success');
+        };
+
+        // ==========================================
+        // NAVIGATION
+        // ==========================================
+        window.switchTab = function(tabName) {
+            state.activeTab = tabName;
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.add('hidden'));
+            document.getElementById(`section-${tabName}`).classList.remove('hidden');
+
+            ['available', 'customers', 'about'].forEach(t => {
+                const deskBtn = document.getElementById(`desk-tab-${t}`);
+                const mobBtn = document.getElementById(`mob-tab-${t}`);
+                if (t === tabName) {
+                    deskBtn.classList.add('tab-active');
+                    deskBtn.classList.remove('text-slate-600');
+                    mobBtn.classList.add('text-sky-600', 'bg-sky-50', 'font-bold');
+                    mobBtn.classList.remove('text-slate-500', 'font-medium');
+                } else {
+                    deskBtn.classList.remove('tab-active');
+                    deskBtn.classList.add('text-slate-600');
+                    mobBtn.classList.remove('text-sky-600', 'bg-sky-50', 'font-bold');
+                    mobBtn.classList.add('text-slate-500', 'font-medium');
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        // ==========================================
+        // RENDER FUNCTIONS
+        // ==========================================
+        window.setFuelFilter = function(fuel) {
+            state.fuelFilter = fuel;
+            document.querySelectorAll('.fuel-filter-btn').forEach(btn => {
+                if (btn.textContent.includes(fuel) || (fuel === 'ALL' && btn.textContent.includes('All'))) {
+                    btn.classList.add('bg-slate-900', 'text-white');
+                    btn.classList.remove('bg-slate-100', 'text-slate-600');
+                } else {
+                    btn.classList.remove('bg-slate-900', 'text-white');
+                    btn.classList.add('bg-slate-100', 'text-slate-600');
+                }
+            });
+            renderCars();
+        };
+
+        window.renderCars = function() {
+            const grid = document.getElementById('cars-grid');
+            const emptyState = document.getElementById('cars-empty-state');
+            const badge = document.getElementById('available-count-badge');
+            const searchQuery = (document.getElementById('car-search')?.value || '').toLowerCase();
+
+            const filtered = state.cars.filter(car => {
+                const matchesSearch = car.name.toLowerCase().includes(searchQuery) || 
+                                      (car.note && car.note.toLowerCase().includes(searchQuery)) ||
+                                      (car.place && car.place.toLowerCase().includes(searchQuery)) ||
+                                      (car.leasePeriod && car.leasePeriod.toLowerCase().includes(searchQuery)) ||
+                                      String(car.year).includes(searchQuery);
+                const matchesFuel = state.fuelFilter === 'ALL' || car.fuel === state.fuelFilter;
+                return matchesSearch && matchesFuel;
+            });
+
+            badge.textContent = filtered.length;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                lucide.createIcons();
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            const cleanPhone = state.about.phone.replace(/[^0-9]/g, '');
+
+            grid.innerHTML = filtered.map(car => {
+                const waText = encodeURIComponent(`നമസ്കാരം ${state.about.name}, നിങ്ങളുടെ ഷോറൂമിലെ ${car.name} (${car.year} മോഡൽ - ${car.price}) എന്ന വണ്ടിയെക്കുറിച്ച് കൂടുതൽ അറിയാൻ താല്പര്യമുണ്ട്.`);
+                const waLink = `https://wa.me/${cleanPhone}?text=${waText}`;
+
+                return `
+                <article class="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 sm:h-56 bg-slate-100 overflow-hidden">
+                            <img src="${car.image}" alt="${car.name}" onerror="this.src='https://placehold.co/800x500/1e293b/ffffff?text=Car+Photo'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-3 left-3 flex gap-1.5">
+                                <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500 text-white shadow-md flex items-center gap-1">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Available
+                                </span>
+                                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-slate-900/80 text-white backdrop-blur-sm">
+                                    ${car.year}
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-5 space-y-3">
+                            <div>
+                                <div class="flex justify-between items-start gap-2">
+                                    <h4 class="font-extrabold text-lg text-slate-900 leading-snug">${car.name}</h4>
+                                </div>
+                                <p class="text-xl font-black text-sky-600 mt-1">${car.price}</p>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-2 pt-1 text-xs font-semibold text-slate-600">
+                                <div class="flex items-center gap-1.5 bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-100">
+                                    <i data-lucide="fuel" class="w-3.5 h-3.5 text-sky-500"></i>
+                                    <span>${car.fuel}</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-100">
+                                    <i data-lucide="settings-2" class="w-3.5 h-3.5 text-sky-500"></i>
+                                    <span>${car.transmission}</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-100">
+                                    <i data-lucide="clock-3" class="w-3.5 h-3.5 text-sky-500"></i>
+                                    <span class="truncate">Lease: ${car.leasePeriod || 'N/A'}</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-100">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-sky-500"></i>
+                                    <span>Year: ${car.year || 'N/A'}</span>
+                                </div>
+                                <div class="col-span-2 flex items-center gap-1.5 bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-100">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-sky-500"></i>
+                                    <span class="truncate">Place: ${car.place || 'N/A'}</span>
+                                </div>
+                            </div>
+
+                            ${car.note ? `<p class="text-xs text-slate-500 bg-sky-50/60 px-3 py-2 rounded-xl border border-sky-100/70">${car.note}</p>` : ''}
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-1 space-y-2">
+                        <a href="${waLink}" target="_blank" class="ios-social-btn ios-wa-fill w-full font-bold py-3 px-4 rounded-xl text-sm hover:opacity-95 transition shadow-sm">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="ios-brand-svg w-[18px] h-[18px]" aria-hidden="true">
+                                <path d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.28-.92-2.44.04-1.16.62-1.72.86-1.96.24-.24.51-.29.68-.29.17 0 .34 0 .49.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.28.02.44-.09.17-.14.27-.27.42-.14.15-.29.33-.41.44-.14.13-.28.27-.12.53.16.26.72 1.19 1.55 1.93 1.06.95 1.96 1.25 2.24 1.39.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.62-.14.25.09 1.58.75 1.85.88.27.13.45.2.52.31Z"/>
+                                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.03-1.32A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.99.78.8-2.91-.2-.31A8.2 8.2 0 1 1 12 20.2Z"/>
+                            </svg>
+                            <span>WhatsApp-ൽ ചോദിക്കാം</span>
+                        </a>
+
+                        ${state.isAdmin ? `
+                        <div class="grid grid-cols-3 gap-1.5 pt-2 border-t border-slate-100">
+                            <button onclick="openCarModal('${car.id}')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-2 px-2 rounded-lg text-xs flex items-center justify-center gap-1">
+                                <i data-lucide="edit-2" class="w-3.5 h-3.5"></i> Edit
+                            </button>
+                            <button onclick="markCarAsSold('${car.id}')" class="bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold py-2 px-2 rounded-lg text-xs flex items-center justify-center gap-1">
+                                <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Sold
+                            </button>
+                            <button onclick="confirmDeleteCar('${car.id}')" class="bg-red-100 hover:bg-red-200 text-red-700 font-bold py-2 px-2 rounded-lg text-xs flex items-center justify-center gap-1">
+                                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Delete
+                            </button>
+                        </div>
+                        ` : ''}
+                    </div>
+                </article>
+                `;
+            }).join('');
+
+            lucide.createIcons();
+        };
+
+        window.renderCustomers = function() {
+            const grid = document.getElementById('customers-grid');
+            const emptyState = document.getElementById('customers-empty-state');
+
+            if (state.customers.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                lucide.createIcons();
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = state.customers.map(cust => `
+                <article class="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-60 bg-slate-100 overflow-hidden">
+                            <img src="${cust.image}" alt="${cust.name}" onerror="this.src='https://placehold.co/800x600/0f172a/ffffff?text=Happy+Customer'" class="w-full h-full object-cover">
+                            <div class="absolute bottom-3 left-3">
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-600/95 text-white shadow backdrop-blur-sm flex items-center gap-1.5">
+                                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Delivered: ${cust.car}
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h4 class="font-extrabold text-base text-slate-900">${cust.name}</h4>
+                            ${cust.review ? `<p class="text-sm text-slate-600 italic leading-relaxed">"${cust.review}"</p>` : ''}
+                        </div>
+                    </div>
+                    ${state.isAdmin ? `
+                    <div class="px-5 pb-4 pt-2 border-t border-slate-100 flex justify-end">
+                        <button onclick="deleteCustomer('${cust.id}')" class="bg-red-50 hover:bg-red-100 text-red-600 font-bold py-1.5 px-3 rounded-lg text-xs flex items-center gap-1">
+                            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Delete Photo
+                        </button>
+                    </div>
+                    ` : ''}
+                </article>
+            `).join('');
+
+            lucide.createIcons();
+        };
+
+        window.renderAbout = function() {
+            document.getElementById('nav-dealer-name').textContent = state.about.name;
+            const footerName = document.getElementById('footer-dealer-name');
+            if (footerName) footerName.textContent = state.about.name;
+            document.getElementById('about-title-display').textContent = state.about.title;
+            document.getElementById('about-desc-display').textContent = state.about.description;
+            document.getElementById('about-phone-display').textContent = state.about.phone;
+            document.getElementById('about-address-display').textContent = state.about.address;
+            document.getElementById('about-hours-display').textContent = state.about.hours;
+
+            // Update Logo across Header, Hero, About, and Footer
+            const logoHtml = state.about.customLogo
+                ? `<img src="${state.about.customLogo}" alt="${state.about.name}" class="w-full h-full object-cover">`
+                : DEFAULT_LOGO_SVG;
+
+            ['header-logo-container', 'hero-logo-box', 'about-logo-container', 'footer-logo-container'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.innerHTML = logoHtml;
+            });
+
+            // Update Phone & WhatsApp Direct Enquiry
+            const cleanPhone = state.about.phone.replace(/[^0-9]/g, '');
+            document.getElementById('about-whatsapp-link').href = `https://wa.me/${cleanPhone}`;
+            document.getElementById('about-call-link').href = `tel:+${cleanPhone}`;
+
+            // Update Social Media & WhatsApp Group Links
+            const waGroup = state.about.whatsappGroupUrl || 'https://chat.whatsapp.com';
+            const insta = state.about.instagramUrl || 'https://instagram.com';
+            const fb = state.about.facebookUrl || 'https://facebook.com';
+
+            ['header-wagroup-btn', 'hero-wagroup-btn', 'about-wagroup-card', 'footer-wagroup-link'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.href = waGroup;
+            });
+
+            ['header-insta-btn', 'hero-insta-btn', 'about-insta-card', 'footer-insta-link'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.href = insta;
+            });
+
+            ['header-fb-btn', 'hero-fb-btn', 'about-fb-card', 'footer-fb-link'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.href = fb;
+            });
+        };
+
+        function renderAll() {
+            renderCars();
+            renderCustomers();
+            renderAbout();
+            lucide.createIcons();
+        }
+
+        // ==========================================
+        // IMAGE & LOGO UPLOAD HELPERS
+        // ==========================================
+        window.handleImageUpload = function(event, inputId, previewId) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const maxW = 800;
+                    const scale = Math.min(1, maxW / img.width);
+                    canvas.width = img.width * scale;
+                    canvas.height = img.height * scale;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.78);
+
+                    document.getElementById(inputId).value = compressedDataUrl;
+                    document.getElementById(previewId).src = compressedDataUrl;
+                    showToast('ഫോട്ടോ അപ്‌ലോഡ് ചെയ്തു!', 'success');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        };
+
+        window.handleLogoUpload = function(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const maxW = 300;
+                    const scale = Math.min(1, maxW / img.width);
+                    canvas.width = img.width * scale;
+                    canvas.height = img.height * scale;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    document.getElementById('edit-dealer-logo').value = canvas.toDataURL('image/jpeg', 0.85);
+                    showToast('പുതിയ ലോഗോ തിരഞ്ഞെടുത്തു. Save Changes അമർത്തുക.', 'info');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        };
+
+        window.resetDefaultLogo = function() {
+            document.getElementById('edit-dealer-logo').value = '';
+            showToast('Default PRIME CAR LEASE ലോഗോ സെറ്റ് ചെയ്തു. Save അമർത്തുക.', 'info');
+        };
+
+        window.updatePreview = function(inputId, previewId) {
+            const val = document.getElementById(inputId).value.trim();
+            if (val) {
+                document.getElementById(previewId).src = val;
+            }
+        };
+
+        // ==========================================
+        // CAR CRUD OPERATIONS
+        // ==========================================
+        window.openCarModal = function(carId = null) {
+            const modal = document.getElementById('car-modal');
+            const title = document.getElementById('car-modal-title');
+            document.getElementById('car-form').reset();
+
+            if (carId) {
+                const car = state.cars.find(c => c.id === carId);
+                if (!car) return;
+                title.textContent = 'വണ്ടിയുടെ വിവരങ്ങൾ എഡിറ്റ് ചെയ്യുക';
+                document.getElementById('car-id').value = car.id;
+                document.getElementById('car-name').value = car.name;
+                document.getElementById('car-price').value = car.price;
+                document.getElementById('car-year').value = car.year;
+                document.getElementById('car-lease-period').value = car.leasePeriod || car.month || '';
+                document.getElementById('car-place').value = car.place || '';
+                document.getElementById('car-fuel').value = car.fuel;
+                document.getElementById('car-transmission').value = car.transmission;
+                document.getElementById('car-note').value = car.note || '';
+                document.getElementById('car-image-url').value = car.image;
+                document.getElementById('car-preview-img').src = car.image;
+            } else {
+                title.textContent = 'പുതിയ വണ്ടി ചേർക്കുക (Add Car)';
+                document.getElementById('car-id').value = '';
+                document.getElementById('car-lease-period').value = '3 - 6 Months';
+                const defaultImg = 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80';
+                document.getElementById('car-image-url').value = defaultImg;
+                document.getElementById('car-preview-img').src = defaultImg;
+            }
+
+            modal.classList.remove('hidden');
+        };
+
+        window.closeCarModal = function() {
+            document.getElementById('car-modal').classList.add('hidden');
+        };
+
+        window.saveCar = function(e) {
+            e.preventDefault();
+            const existingId = document.getElementById('car-id').value;
+            const id = existingId || 'car-' + Date.now();
+
+            const carData = {
+                id,
+                name: document.getElementById('car-name').value.trim(),
+                price: document.getElementById('car-price').value.trim(),
+                year: document.getElementById('car-year').value.trim(),
+                leasePeriod: document.getElementById('car-lease-period').value.trim(),
+                place: document.getElementById('car-place').value.trim(),
+                fuel: document.getElementById('car-fuel').value,
+                transmission: document.getElementById('car-transmission').value,
+                note: document.getElementById('car-note').value.trim(),
+                image: document.getElementById('car-image-url').value.trim() || 'https://placehold.co/800x500/1e293b/ffffff?text=Car+Image',
+                createdAt: existingId ? (state.cars.find(c => c.id === existingId)?.createdAt || Date.now()) : Date.now()
+            };
+
+            if (existingId) {
+                state.cars = state.cars.map(c => c.id === existingId ? carData : c);
+            } else {
+                state.cars.unshift(carData);
+            }
+            saveToLocalStorage();
+            renderCars();
+            closeCarModal();
+            showToast(existingId ? 'വണ്ടിയുടെ വിവരങ്ങൾ അപ്ഡേറ്റ് ചെയ്തു!' : 'പുതിയ വണ്ടി ലിസ്റ്റിലേക്ക് ചേർത്തു!', 'success');
+        };
+
+        window.confirmDeleteCar = function(carId) {
+            const car = state.cars.find(c => c.id === carId);
+            if (!car) return;
+
+            openConfirmModal(
+                'വണ്ടി ഡിലീറ്റ് ചെയ്യണോ?',
+                `"${car.name}" സ്റ്റോക്ക് ലിസ്റ്റിൽ നിന്നും ഒഴിവാക്കുകയാണ്.`,
+                () => {
+                    state.cars = state.cars.filter(c => c.id !== carId);
+                    saveToLocalStorage();
+                    renderCars();
+                    showToast('വണ്ടി ലിസ്റ്റിൽ നിന്നും നീക്കം ചെയ്തു.', 'info');
+                }
+            );
+        };
+
+        window.markCarAsSold = function(carId) {
+            const car = state.cars.find(c => c.id === carId);
+            if (!car) return;
+
+            openConfirmModal(
+                'ഈ വണ്ടി വിറ്റുപോയോ? (Mark as Sold)',
+                `"${car.name}" Available ലിസ്റ്റിൽ നിന്നും മാറ്റി, ഹാപ്പി കസ്റ്റമർ ഫോട്ടോ ചേർക്കാനുള്ള പേജ് തുറക്കട്ടെ?`,
+                () => {
+                    state.cars = state.cars.filter(c => c.id !== carId);
+                    saveToLocalStorage();
+                    renderCars();
+                    showToast('വണ്ടി Sold ആയി മാറ്റി! ഇനി കസ്റ്റമറുടെ ഫോട്ടോ ചേർക്കാം.', 'success');
+                    switchTab('customers');
+                    openCustomerModal(car.name, car.image);
+                },
+                true
+            );
+        };
+
+        // ==========================================
+        // HAPPY CUSTOMERS CRUD
+        // ==========================================
+        window.openCustomerModal = function(prefillCar = '', prefillImg = '') {
+            document.getElementById('customer-form').reset();
+            const img = prefillImg || 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80';
+            document.getElementById('cust-image-url').value = img;
+            document.getElementById('cust-preview-img').src = img;
+            if (prefillCar) {
+                document.getElementById('cust-car').value = prefillCar;
+            }
+            document.getElementById('customer-modal').classList.remove('hidden');
+        };
+
+        window.closeCustomerModal = function() {
+            document.getElementById('customer-modal').classList.add('hidden');
+        };
+
+        window.saveCustomer = function(e) {
+            e.preventDefault();
+            const id = 'cust-' + Date.now();
+            const custData = {
+                id,
+                name: document.getElementById('cust-name').value.trim(),
+                car: document.getElementById('cust-car').value.trim(),
+                review: document.getElementById('cust-review').value.trim(),
+                image: document.getElementById('cust-image-url').value.trim() || 'https://placehold.co/800x600/0f172a/ffffff?text=Happy+Customer',
+                createdAt: Date.now()
+            };
+
+            state.customers.unshift(custData);
+            saveToLocalStorage();
+            renderCustomers();
+            closeCustomerModal();
+            showToast('പുതിയ ഹാപ്പി കസ്റ്റമർ ഫോട്ടോ ചേർത്തു!', 'success');
+        };
+
+        window.deleteCustomer = function(custId) {
+            openConfirmModal(
+                'ഫോട്ടോ ഡിലീറ്റ് ചെയ്യണോ?',
+                'ഈ ഹാപ്പി കസ്റ്റമർ പോസ്റ്റ് നീക്കം ചെയ്യണോ?',
+                () => {
+                    state.customers = state.customers.filter(c => c.id !== custId);
+                    saveToLocalStorage();
+                    renderCustomers();
+                    showToast('നീക്കം ചെയ്തു.', 'info');
+                }
+            );
+        };
+
+        // ==========================================
+        // ABOUT US & SOCIAL LINKS EDITING
+        // ==========================================
+        window.openAboutEditModal = function() {
+            document.getElementById('edit-dealer-name').value = state.about.name;
+            document.getElementById('edit-dealer-desc').value = state.about.description;
+            document.getElementById('edit-dealer-phone').value = state.about.phone;
+            document.getElementById('edit-dealer-hours').value = state.about.hours;
+            document.getElementById('edit-dealer-address').value = state.about.address;
+            document.getElementById('edit-dealer-wagroup').value = state.about.whatsappGroupUrl || '';
+            document.getElementById('edit-dealer-insta').value = state.about.instagramUrl || '';
+            document.getElementById('edit-dealer-fb').value = state.about.facebookUrl || '';
+            document.getElementById('edit-dealer-logo').value = state.about.customLogo || '';
+            document.getElementById('about-modal').classList.remove('hidden');
+        };
+
+        window.closeAboutEditModal = function() {
+            document.getElementById('about-modal').classList.add('hidden');
+        };
+
+        window.saveAboutDetails = function(e) {
+            e.preventDefault();
+            const newName = document.getElementById('edit-dealer-name').value.trim();
+            state.about = {
+                name: newName,
+                title: `${newName} — വിശ്വസ്തതയുടെ പര്യായം`,
+                description: document.getElementById('edit-dealer-desc').value.trim(),
+                phone: document.getElementById('edit-dealer-phone').value.trim(),
+                hours: document.getElementById('edit-dealer-hours').value.trim(),
+                address: document.getElementById('edit-dealer-address').value.trim(),
+                whatsappGroupUrl: document.getElementById('edit-dealer-wagroup').value.trim() || 'https://chat.whatsapp.com',
+                instagramUrl: document.getElementById('edit-dealer-insta').value.trim() || 'https://instagram.com',
+                facebookUrl: document.getElementById('edit-dealer-fb').value.trim() || 'https://facebook.com',
+                customLogo: document.getElementById('edit-dealer-logo').value.trim()
+            };
+            saveToLocalStorage();
+            renderAbout();
+            renderCars();
+            closeAboutEditModal();
+            showToast('വിവരങ്ങളും സോഷ്യൽ മീഡിയ ലിങ്കുകളും അപ്ഡേറ്റ് ചെയ്തു!', 'success');
+        };
+
+        // ==========================================
+        // CUSTOM CONFIRM & TOAST HELPERS
+        // ==========================================
+        function openConfirmModal(title, message, onConfirm, isPositive = false) {
+            document.getElementById('confirm-title').textContent = title;
+            document.getElementById('confirm-message').textContent = message;
+            const yesBtn = document.getElementById('confirm-yes-btn');
+            const iconBox = document.getElementById('confirm-icon-box');
+
+            if (isPositive) {
+                yesBtn.className = 'flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm';
+                iconBox.className = 'w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto';
+                iconBox.innerHTML = '<i data-lucide="check-circle" class="w-6 h-6"></i>';
+            } else {
+                yesBtn.className = 'flex-1 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm';
+                iconBox.className = 'w-12 h-12 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center mx-auto';
+                iconBox.innerHTML = '<i data-lucide="trash-2" class="w-6 h-6"></i>';
+            }
+
+            yesBtn.onclick = () => {
+                closeConfirmModal();
+                onConfirm();
+            };
+
+            document.getElementById('confirm-modal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        window.closeConfirmModal = function() {
+            document.getElementById('confirm-modal').classList.add('hidden');
+        };
+
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bg = type === 'success' ? 'bg-slate-900 border-emerald-500' : 'bg-slate-900 border-sky-500';
+            toast.className = `${bg} text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-2xl shadow-xl border-l-4 flex items-center justify-between gap-3 pointer-events-auto transition-all duration-300`;
+            toast.innerHTML = `<span>${message}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        // Initialize App
+        loadFromLocalStorage();
+        renderAll();
+        checkAdminRouteTrigger();
+    </script>
+</body>
+</html>
